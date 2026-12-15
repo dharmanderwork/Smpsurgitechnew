@@ -322,50 +322,50 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
               <div className="bg-slate-50 border border-slate-200 rounded-lg p-4 space-y-3">
                 <div className="flex items-center gap-2">
                   <Truck className="w-4 h-4 text-cyan-800" />
-                  <h2 className="font-bold text-slate-900 text-sm">SMP Surgitech Regional Cath Lab Delivery Network</h2>
+                  <h2 className="font-bold text-slate-900 text-sm">SMP Surgitech Cath Lab Delivery & Consignment Assurance</h2>
                 </div>
                 <p className="text-slate-600 leading-relaxed">
-                  Permanent consigned stock and emergency backup consoles are stationed across our regional distribution hubs to guarantee uninterrupted cath lab and surgical operations.
+                  Permanent consigned stock and emergency backup consoles are maintained under strict cold-chain protocols to guarantee uninterrupted cath lab and surgical operations.
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
                   <div className="bg-white p-3 rounded border border-slate-200 space-y-1">
                     <div className="flex items-center gap-1.5 font-bold text-slate-900">
-                      <MapPin className="w-3.5 h-3.5 text-cyan-700" />
-                      <span>South Rajasthan (Udaipur Regional Hub)</span>
+                      <Truck className="w-3.5 h-3.5 text-cyan-700" />
+                      <span>Rapid Emergency Dispatch</span>
                     </div>
                     <p className="text-[11px] text-slate-600">
-                      Serving Udaipur, Dungarpur, Banswara, Pratapgarh, Rajsamand, Chittorgarh, and Bhilwara. Emergency delivery in 1 to 3 hours.
+                      Priority 2 to 4 hour courier dispatch for acute coronary procedures and emergency hemodynamic support.
                     </p>
                   </div>
 
                   <div className="bg-white p-3 rounded border border-slate-200 space-y-1">
                     <div className="flex items-center gap-1.5 font-bold text-slate-900">
-                      <MapPin className="w-3.5 h-3.5 text-cyan-700" />
-                      <span>Madhya Pradesh (Indore & Bhopal Hubs)</span>
+                      <ShieldCheck className="w-3.5 h-3.5 text-emerald-700" />
+                      <span>Cold-Chain & UDI Compliance</span>
                     </div>
                     <p className="text-[11px] text-slate-600">
-                      Serving Indore, Bhopal, Jabalpur, Gwalior, Ujjain, Sagar, and Rewa with 2 to 4 hour express dispatch.
+                      15°C–25°C controlled warehousing with electronic datalogging, sterile barrier checks, and full lot traceability.
                     </p>
                   </div>
 
                   <div className="bg-white p-3 rounded border border-slate-200 space-y-1">
                     <div className="flex items-center gap-1.5 font-bold text-slate-900">
-                      <MapPin className="w-3.5 h-3.5 text-cyan-700" />
-                      <span>Chhattisgarh (Raipur & Durg Hubs)</span>
+                      <Layers className="w-3.5 h-3.5 text-cyan-700" />
+                      <span>Hospital Cabinet Consignment</span>
                     </div>
                     <p className="text-[11px] text-slate-600">
-                      Full state coverage including Raipur, Bilaspur, Durg-Bhilai, Korba, and Jagdalpur with dedicated cold-chain logging.
+                      Pay-per-use on-site stent and catheter matrices with automated expiry tracking and monthly reconciliation.
                     </p>
                   </div>
 
                   <div className="bg-white p-3 rounded border border-slate-200 space-y-1">
                     <div className="flex items-center gap-1.5 font-bold text-slate-900">
-                      <MapPin className="w-3.5 h-3.5 text-cyan-700" />
-                      <span>Uttar Pradesh (Agra/Kanpur Corridor)</span>
+                      <Sparkles className="w-3.5 h-3.5 text-cyan-700" />
+                      <span>On-Site Clinical Specialists</span>
                     </div>
                     <p className="text-[11px] text-slate-600">
-                      Dedicated technical specialists serving Kanpur, Agra, Jhansi, Prayagraj, and Varanasi cardiac institutes.
+                      Dedicated factory-trained clinical applications support for complex PCI, OCT, FFR, and standby consoles.
                     </p>
                   </div>
                 </div>

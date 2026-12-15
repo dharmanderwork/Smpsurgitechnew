@@ -89,7 +89,7 @@ export const CatalogView: React.FC<CatalogViewProps> = ({
             <span>No retail checkout. Direct inquiry contact form and PDF spec browser on each product for instant hospital quotation.</span>
           </span>
           <span className="text-emerald-800 font-semibold">
-            Emergency Cath Lab Consignment · MP · CG · South Rajasthan · UP
+            Emergency Cath Lab Consignment · ISO 13485:2016 Cold-Chain Verified
           </span>
         </div>
       </div>

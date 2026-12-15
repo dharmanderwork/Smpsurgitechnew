@@ -194,7 +194,7 @@ export const TESTIMONIALS: Testimonial[] = [
     state: 'South Rajasthan',
     rating: 5,
     verifiedCathLab: true,
-    comment: 'SMP Surgitech is our most reliable partner for acute coronary intervention supplies in South Rajasthan. Their availability of XIENCE Skypoint stents and immediate on-site OCT imaging catheter backup during high-risk emergency angioplasties in Udaipur is unrivaled.',
+    comment: 'SMP Surgitech is our most reliable partner for acute coronary intervention supplies. Their availability of XIENCE Skypoint stents and immediate on-site OCT imaging catheter backup during high-risk emergency angioplasties is unrivaled.',
     date: 'February 2026',
     specialty: 'Interventional Cardiology'
   },
@@ -207,7 +207,7 @@ export const TESTIMONIALS: Testimonial[] = [
     state: 'Madhya Pradesh',
     rating: 5,
     verifiedCathLab: true,
-    comment: 'We rely on SMP Surgitech for both critical hemodynamic consoles like IABP and precision cardiovascular surgical instrument sets. Their batch verification, cold-chain discipline, and 2-hour response time in Indore make them an indispensable healthcare partner.',
+    comment: 'We rely on SMP Surgitech for both critical hemodynamic consoles like IABP and precision cardiovascular surgical instrument sets. Their batch verification, cold-chain discipline, and rapid response time make them an indispensable healthcare partner.',
     date: 'January 2026',
     specialty: 'Cardiothoracic Surgery'
   },
@@ -241,12 +241,12 @@ export const TESTIMONIALS: Testimonial[] = [
     id: 'test-5',
     authorName: 'Dr. Naresh Choudhary, MBBS, MS',
     designation: 'Chief Medical Superintendent & Procurement Chair',
-    institution: 'Bhilwara Heart & Multispeciality Hospital',
+    institution: 'Heart & Multispeciality Cardiac Institute',
     city: 'Bhilwara',
     state: 'South Rajasthan',
     rating: 5,
     verifiedCathLab: true,
-    comment: 'For hospitals in Bhilwara, Chittorgarh, and Rajsamand, having SMP Surgitech warehouse in nearby Udaipur means emergency delivery within 90 minutes. Their Pocket ECG diagnostic units and Abbott vascular systems have elevated our patient care.',
+    comment: 'Having SMP Surgitech manage our sterile consignment inventory means rapid emergency delivery within 90 minutes. Their Pocket ECG diagnostic units and Abbott vascular systems have elevated our patient care.',
     date: 'February 2026',
     specialty: 'Hospital Administration & Procurement'
   }
@@ -277,7 +277,7 @@ const RAW_SURGICAL_PRODUCTS: Product[] = [
     },
     mriSafety: 'MR Conditional up to 3.0 Tesla',
     regulatoryStatus: ['CDSCO / DCGI Approved', 'US FDA Approved', 'CE Mark Certified', 'ISO 13485'],
-    leadTime: 'Immediate Dispatch / 2-3h Emergency Delivery across MP, CG, South Rajasthan & UP',
+    leadTime: 'Immediate Dispatch / 2-3h Emergency Cath Lab Delivery',
     packaging: 'Single unit sterile tyvek blister pack with traceability UDI labels',
     image: HERO_IMAGE,
     featured: true,
@@ -371,7 +371,7 @@ const RAW_SURGICAL_PRODUCTS: Product[] = [
     },
     mriSafety: 'MR Conditional up to 3.0 Tesla',
     regulatoryStatus: ['CDSCO / DCGI Approved', 'US FDA Approved', 'CE Mark Certified', 'ISO 13485'],
-    leadTime: 'Available for Immediate Cath Lab Delivery across MP, CG, South Rajasthan & UP',
+    leadTime: 'Available for Immediate Cath Lab Delivery & Consignment',
     packaging: 'Rigid sealed blister with reinforced catheter protective sheath',
     image: HERO_IMAGE,
     featured: true,
@@ -436,7 +436,7 @@ const RAW_SURGICAL_PRODUCTS: Product[] = [
     },
     mriSafety: 'MR Conditional up to 3.0 Tesla',
     regulatoryStatus: ['CDSCO / DCGI Approved', 'US FDA Approved', 'CE Mark Certified'],
-    leadTime: 'Immediate Dispatch from Regional Hubs (Udaipur, Indore, Raipur, Agra)',
+    leadTime: 'Immediate Dispatch from Temperature-Controlled Sterile Hubs',
     packaging: 'Single unit sterile clinical pouch in protective carton',
     image: HERO_IMAGE,
     featured: false,
@@ -501,7 +501,7 @@ const RAW_SURGICAL_PRODUCTS: Product[] = [
     },
     mriSafety: 'MR Conditional up to 3.0 Tesla',
     regulatoryStatus: ['CDSCO / DCGI Approved', 'US FDA Approved', 'CE Mark Certified'],
-    leadTime: 'In Stock across MP, CG, South Rajasthan & UP Cath Lab Hubs',
+    leadTime: 'In Stock for Immediate Cath Lab Consignment Dispatch',
     packaging: 'Sterile clinical carton with UDI barcoding',
     image: HERO_IMAGE,
     featured: false,
@@ -642,7 +642,7 @@ const RAW_SURGICAL_PRODUCTS: Product[] = [
     },
     mriSafety: 'Non-implantable diagnostic tool',
     regulatoryStatus: ['CDSCO Approved', 'US FDA Approved', 'CE Mark Certified'],
-    leadTime: 'Express 2-3h Delivery to Cath Labs across MP, CG, South Rajasthan & UP',
+    leadTime: 'Express 2-3h Priority Delivery to Hospital Cath Labs',
     packaging: 'Individual sterile hoop dispenser carton',
     image: CATHLAB_OCT_IMAGE,
     featured: false,
@@ -674,8 +674,8 @@ const RAW_SURGICAL_PRODUCTS: Product[] = [
           subtitle: 'Cath Lab Standby & Emergency Courier Dispatch',
           sections: [
             {
-              heading: '2.0 Emergency Logistics across Central & Western India',
-              text: 'SMP Surgitech maintains permanent consigned stock of PressureWires across hospital cath labs in Indore, Bhopal, Raipur, Udaipur, Bhilwara, and Kanpur.'
+              heading: '2.0 Emergency Cath Lab Logistics',
+              text: 'SMP Surgitech maintains permanent consigned stock of PressureWires for hospital cath labs with rapid priority restocking.'
             }
           ]
         }
@@ -860,7 +860,7 @@ const RAW_SURGICAL_PRODUCTS: Product[] = [
     },
     mriSafety: 'MR Unsafe (Electromechanical blood pump)',
     regulatoryStatus: ['CDSCO Registered', 'US FDA PMA Approved', 'CE Mark Certified'],
-    leadTime: 'Emergency Rapid Standby Deployment & Consignment across MP, CG, South RJ & UP',
+    leadTime: 'Emergency Rapid Standby Deployment & Hospital Consignment',
     packaging: 'Rigid sealed surgical catheter tray with optical sensor connectors',
     image: IMPELLA_IABP_IMAGE,
     featured: true,
@@ -939,7 +939,7 @@ const RAW_SURGICAL_PRODUCTS: Product[] = [
     },
     mriSafety: 'MR Unsafe Console / Catheter non-ferromagnetic in patient',
     regulatoryStatus: ['CDSCO Approved', 'US FDA Approved', 'CE Mark Certified'],
-    leadTime: 'Immediate Consignment & Emergency Console Standby in MP, CG, South RJ & UP',
+    leadTime: 'Immediate Consignment & Emergency Console Standby',
     packaging: 'Complete sterile insertion kit with puncture needle, dilatators, and helium lines',
     image: IMPELLA_IABP_IMAGE,
     featured: true,
@@ -985,8 +985,8 @@ const RAW_SURGICAL_PRODUCTS: Product[] = [
           subtitle: 'SMP Surgitech Standby Console Maintenance',
           sections: [
             {
-              heading: '3.0 Backup Consoles in Central & Western Hubs',
-              text: 'SMP Surgitech provides standby backup IABP consoles on permanent lease or emergency consignment across major ICUs and Cath Labs in Central India.'
+              heading: '3.0 Standby Backup Console Availability',
+              text: 'SMP Surgitech provides standby backup IABP consoles on permanent lease or emergency consignment for major ICUs and Cath Labs.'
             }
           ]
         }
@@ -1083,7 +1083,7 @@ const RAW_SURGICAL_PRODUCTS: Product[] = [
     },
     mriSafety: 'Surgical instrument (Used in operating suite, non-implantable)',
     regulatoryStatus: ['ISO 13485:2016 Certified', 'CE Mark MDR Class Ir', 'CDSCO Registered'],
-    leadTime: 'In Stock for Immediate Delivery across MP, CG, South Rajasthan & UP',
+    leadTime: 'In Stock for Immediate Institutional Delivery',
     packaging: 'Medical-grade perforated stainless steel autoclave sterilization cassette with silicone mats',
     image: SURGICAL_SET_IMAGE,
     featured: true,
@@ -1163,7 +1163,7 @@ const RAW_SURGICAL_PRODUCTS: Product[] = [
     },
     mriSafety: 'Non-implantable surgical suite equipment',
     regulatoryStatus: ['ISO 13485:2016 Certified', 'CE Mark MDR Class Ir', 'CDSCO Registered'],
-    leadTime: 'In Stock / 24-48h Express Dispatch across MP, CG, South Rajasthan & UP',
+    leadTime: 'In Stock / 24-48h Express Institutional Dispatch',
     packaging: 'Two-tier heavy-duty anodized aluminum sterilization container with silicone brackets',
     image: CARDIO_INSTRUMENTS_IMAGE,
     featured: false,
@@ -2652,11 +2652,11 @@ function enrichProduct(p: Product): Product {
         {
           pageNumber: 2,
           title: 'Cath Lab Sizing & Consignment Storage Protocol',
-          subtitle: 'SMP Surgitech Regional Cath Lab Consignment Protocol',
+          subtitle: 'SMP Surgitech Institutional Cath Lab Consignment Protocol',
           sections: [
             {
               heading: '3.0 Consignment & Rapid Cath Lab Supply',
-              text: 'Maintained in continuous hospital consignment stock across our regional warehouses in Udaipur, Indore, Raipur, and Agra. Direct dispatch with 1 to 3 hours courier window for emergency angioplasties.',
+              text: 'Maintained in continuous hospital consignment stock across our temperature-controlled distribution hubs. Direct dispatch with 1 to 3 hours courier window for emergency angioplasties.',
               bulletPoints: [
                 'Individual batch verification with sterile indicator integrity checks',
                 'Store between 15°C and 25°C away from direct sunlight',

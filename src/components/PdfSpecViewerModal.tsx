@@ -109,7 +109,7 @@ ${product.keyFeatures.map((f, i) => `${i + 1}. ${f}`).join('\n')}
 
 =======================================================
 CONFIDENTIAL HEALTHCARE PROCUREMENT SPECIFICATION
-SMP Surgitech · Central & Western India Cardiology Logistics Hub
+SMP Surgitech · Institutional Cardiology & Surgical Distribution
 Inquiries: procurement@smpsurgitech.com | +91 94140 88210
 =======================================================`;
 
@@ -314,7 +314,7 @@ Inquiries: procurement@smpsurgitech.com | +91 94140 88210
                       </span>
                     </div>
                     <p className="text-[11px] text-slate-500 font-sans tracking-wide mt-0.5">
-                      Authorized Medical Device Distributor · MP · Chhattisgarh · South Rajasthan · Uttar Pradesh
+                      Authorized Interventional Cardiology & Surgical Medical Device Distributor
                     </p>
                   </div>
 
@@ -420,7 +420,7 @@ Inquiries: procurement@smpsurgitech.com | +91 94140 88210
                     <Shield className="w-3 h-3 text-emerald-600" />
                     <span>ISO 13485:2016 Audited & CDSCO Licensed</span>
                   </div>
-                  <div>Territory Warehouses: Udaipur · Indore · Raipur · Agra</div>
+                  <div>CDSCO Form MD-41 · Cold-Chain Sterile Distribution</div>
                 </div>
               </div>
             </div>

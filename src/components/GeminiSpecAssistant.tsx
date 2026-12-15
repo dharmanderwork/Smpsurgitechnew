@@ -56,7 +56,7 @@ export const GeminiSpecAssistant: React.FC<GeminiSpecAssistantProps> = ({
       setResponseMarkdown(data.text || 'No recommendation received.');
     } catch (err: any) {
       setResponseMarkdown(
-        `**SMP Surgitech Technical Assistance:**\n\nFor immediate interventional cardiology device matching, cath lab consignment, or emergency delivery across Madhya Pradesh, Chhattisgarh, South Rajasthan, and Uttar Pradesh, contact our clinical desk directly at **+91 94140 88210** or email **cardio@smpsurgitech.com**.`
+        `**SMP Surgitech Technical Assistance:**\n\nFor immediate interventional cardiology device matching, cath lab consignment, or emergency delivery, contact our clinical desk directly at **+91 94140 88210** or email **cardio@smpsurgitech.com**.`
       );
     } finally {
       setIsLoading(false);

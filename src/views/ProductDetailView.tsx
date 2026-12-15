@@ -524,7 +524,7 @@ export const ProductDetailView: React.FC<ProductDetailViewProps> = ({
                           <span>Emergency Response SLA</span>
                         </div>
                         <p className="text-slate-600 leading-relaxed">
-                          2 to 4 hours emergency dispatch across Madhya Pradesh (Indore, Bhopal), Chhattisgarh (Raipur), South Rajasthan (Udaipur, Bhilwara), and Southern UP.
+                          Rapid 2 to 4 hour priority emergency dispatch directly to hospital catheterization labs and surgical operating suites.
                         </p>
                       </div>
 
@@ -551,10 +551,10 @@ export const ProductDetailView: React.FC<ProductDetailViewProps> = ({
                       <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
                         <div className="font-bold text-slate-900 flex items-center gap-2">
                           <MapPin className="w-4 h-4 text-rose-600" />
-                          <span>Regional Hubs</span>
+                          <span>Dedicated Logistics Network</span>
                         </div>
                         <p className="text-slate-600 leading-relaxed">
-                          Direct warehouses in Udaipur (Rajasthan HQ), Indore (MP Hub), and Raipur (CG Hub) with 24x7 standby logistics teams.
+                          Temperature-controlled sterile distribution facilities with 24x7 standby logistics and clinical applications teams.
                         </p>
                       </div>
                     </div>
