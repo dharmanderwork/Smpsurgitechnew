@@ -111,9 +111,34 @@ Provide a thorough, clinical, metallurgical, and tender-ready analysis matching 
   };
 }
 
+function seoMetaUrlPlugin(): Plugin {
+  const rawOrigin =
+    process.env.VITE_SITE_URL ||
+    (process.env.VERCEL_PROJECT_PRODUCTION_URL
+      ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+      : '') ||
+    (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : '') ||
+    process.env.APP_URL ||
+    '';
+
+  const normalizedOrigin = rawOrigin.replace(/\/+$/, '');
+
+  return {
+    name: 'seo-meta-url-injector',
+    transformIndexHtml(html) {
+      let output = html.replace(/__SITE_URL__/g, normalizedOrigin);
+      if (!normalizedOrigin) {
+        output = output.replace(/<link rel="canonical"[^>]*>\s*/i, '');
+        output = output.replace(/<meta property="og:url"[^>]*>\s*/i, '');
+      }
+      return output;
+    }
+  };
+}
+
 export default defineConfig(() => {
   return {
-    plugins: [react(), tailwindcss(), geminiApiPlugin()],
+    plugins: [react(), tailwindcss(), geminiApiPlugin(), seoMetaUrlPlugin()],
     resolve: {
       alias: {
         '@': path.resolve(__dirname, '.'),

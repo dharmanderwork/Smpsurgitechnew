@@ -116,13 +116,13 @@ export const Navbar: React.FC<NavbarProps> = ({
             )}
           </button>
 
-          {/* Primary Action Button: Renamed to "Contact" as requested */}
+          {/* Primary Action Button: Hidden on mobile header next to Cart; accessible in desktop bar & mobile drawer */}
           <button
             onClick={() => {
               onNavigate('contact');
               setMobileMenuOpen(false);
             }}
-            className="px-3 sm:px-4 py-1.5 sm:py-2 text-xs font-bold text-white bg-slate-900 hover:bg-cyan-950 rounded-lg transition-all shadow-xs cursor-pointer whitespace-nowrap"
+            className="hidden lg:inline-flex px-3 sm:px-4 py-1.5 sm:py-2 text-xs font-bold text-white bg-slate-900 hover:bg-cyan-950 rounded-lg transition-all shadow-xs cursor-pointer whitespace-nowrap"
           >
             Contact
           </button>
