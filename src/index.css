@@ -47,3 +47,25 @@
     linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
 }
+
+/* Clean Print / Save-as-PDF layout for technical specification sheets */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+
+  body.smp-printing-spec {
+    background-color: #ffffff !important;
+    color: #0f172a !important;
+  }
+
+  body.smp-printing-spec > #root {
+    display: none !important;
+  }
+
+  body.smp-printing-spec > .smp-spec-print-portal {
+    display: block !important;
+  }
+}
+

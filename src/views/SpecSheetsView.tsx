@@ -119,7 +119,7 @@ export const SpecSheetsView: React.FC<SpecSheetsViewProps> = ({
                 <div className="pt-4 mt-4 border-t border-slate-100 flex items-center justify-between gap-2">
                   <div className="flex items-center gap-2">
                     <a
-                      href={pdfItem.fileUrl}
+                      href={encodeURI(pdfItem.fileUrl)}
                       download={pdfItem.fileName}
                       className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-slate-900 hover:bg-cyan-900 text-white font-semibold text-xs rounded-lg transition-colors cursor-pointer shadow-xs"
                       title="Download PDF directly to computer"
@@ -129,7 +129,7 @@ export const SpecSheetsView: React.FC<SpecSheetsViewProps> = ({
                     </a>
 
                     <a
-                      href={pdfItem.fileUrl}
+                      href={encodeURI(pdfItem.fileUrl)}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1 px-2.5 py-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs rounded-lg transition-colors cursor-pointer"
